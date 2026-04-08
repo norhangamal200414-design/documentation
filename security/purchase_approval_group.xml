@@ -1,0 +1,6 @@
+<odoo>
+    <record id="group_purchase_approval_manager" model="res.groups">
+        <field name="name">Purchase Approval Managers</field>
+        <field name="category_id" ref="base.module_category_sales"/>
+    </record>
+</odoo>

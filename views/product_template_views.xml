@@ -1,0 +1,43 @@
+<odoo>
+    <record id="view_product_form_inherit_warning" model="ir.ui.view">
+        <field name="name">product.template.form.warning.selection</field>
+        <field name="model">product.template</field>
+        <field name="inherit_id" ref="product.product_template_only_form_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='sale_line_warn_msg']" position="attributes">
+                <attribute name="selection">[('0','Focus'),('1','Requires Approval'),('2','Blocked')]</attribute>
+            </xpath>
+
+<!--            <xpath expr="//sheet" position="inside">-->
+<!--                <group modifiers="{'invisible':['sale_line_warn_msg','=','0']}">-->
+<!--                    <button name="action_manager_approve"-->
+<!--                            type="object"-->
+<!--                            string="Approve"-->
+<!--                            class="oe_highlight"-->
+<!--                            groups="product_warning.group_sales_approval_manager"/>-->
+
+<!--                    <button name="action_manager_reject"-->
+<!--                            type="object"-->
+<!--                            string="Reject"-->
+<!--                            class="btn-danger"-->
+<!--                            groups="product_warning.group_sales_approval_manager"/>-->
+
+<!--                    <field name="manager_approved" readonly="1"/>-->
+<!--                </group>-->
+<!--            </xpath>-->
+        </field>
+    </record>
+
+    <record id="view_purchase_product_form_inherit_warning" model="ir.ui.view">
+        <field name="name">product.template.form.warning.selection</field>
+        <field name="model">product.template</field>
+        <field name="inherit_id" ref="product.product_template_only_form_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='purchase_line_warn_msg']" position="attributes">
+                <attribute name="selection">[('0','Focus'),('1','Requires Approval'),('2','Blocked')]</attribute>
+            </xpath>
+        </field>
+    </record>
+</odoo>
+
+
